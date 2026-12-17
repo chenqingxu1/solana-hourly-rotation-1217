@@ -44,3 +44,5 @@ same orders.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/chenqingxu1/solana-hourly-rotation-1217/rank.svg)
+![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/chenqingxu1/solana-hourly-rotation-1217/reward.svg)
